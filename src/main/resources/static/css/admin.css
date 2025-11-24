@@ -1,0 +1,249 @@
+html{
+  overflow-x: hidden; 
+  overscroll-behavior: none;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Encabezado de la página */
+
+@media screen and (max-width:992px){
+  .navbar-nav .nav-item{
+  text-align: center;
+  }
+
+  .contenedor-menu{
+    text-align: center;
+  }
+
+  .contenedor-menu button{
+    margin-right: 0rem;
+  }
+  .contenedor-menu button:last-child{
+    margin-left: 1rem;
+  }
+
+  .contenedor-menu{
+    margin-bottom: 1rem;
+  }
+}
+
+
+header{
+  z-index: 1;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  font-family: 'Bebas Neue';
+}
+.menu-principal{
+  padding: 0px !important;
+}
+.menu-container{
+  background-color: #000000 !important;
+  color: white !important;
+}
+
+.navbar-nav .nav-link{
+  font-size: 1.2rem;
+  color: white !important;
+}
+
+.navbar-nav .nav-link:hover{
+  color: #87ff00 !important;
+  text-decoration: underline;
+}
+
+.carrito{
+  border-radius: 2px !important;
+  border-color: transparent !important;
+  background-color: #87ff00 !important;
+  color: #000000 !important;
+  margin-right: 2rem;
+  font-size: 1.2rem !important;
+}
+.logo-img{
+  width: 4rem;
+  height: 4rem;
+}
+
+.menu-desplegable{
+  background-color: #87ff00 !important;
+}
+
+.contenedor-botones{
+  max-width: 10rem;
+  margin: 0rem;
+}
+
+.panel-gestion, .panel-producto {
+  border-radius: 16px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+.panel-gestion:hover, .panel-producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.input-custom {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+.input-custom:focus {
+  border-color: #a0ff00;
+  box-shadow: 0 0 0 0.2rem rgba(160, 255, 0, 0.25);
+}
+
+.btn-lime {
+  background-color: #a0ff00 !important;
+  color: #000 !important;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  border: none !important;
+}
+
+.btn-lime:hover {
+  background-color: #8be000 !important;
+  transform: scale(1.03);
+}
+
+.btn-outline-dark {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-dark:hover {
+  background-color: #000;
+  color: #a0ff00;
+  border-color: #000;
+}
+
+.active-panel {
+  display: block !important;
+}
+
+@media (max-width: 768px) {
+  .btn-lime, .btn-outline-dark {
+    font-size: 0.9rem;
+  }
+}
+
+/* Ventana Modal */
+
+
+.login-modal {
+  border-radius: 20px;
+  font-family: 'Bebas Neue';
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.login-modal h2 {
+  color: #000;
+  font-size: 1.6rem;
+}
+
+.input-custom {
+  border-radius: 12px;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+.input-custom:focus {
+  border-color: #90ee02;
+  box-shadow: 0 0 0 0.2rem rgba(144, 238, 2, 0.25);
+}
+
+.btn-login {
+  background-color: #90ee02;
+  color: #000;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  width: 8rem !important;
+}
+
+.btn-login:hover {
+  background-color: #76c702;
+  transform: scale(1.03);
+}
+
+.btn-outline-dark {
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.modal-footer p {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Boton Whatsapp */
+
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 28px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  background-color: #20b958;
+  transform: scale(1.1);
+}
+
+.whatsapp-icon {
+  width: 35px;
+  height: 35px;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .whatsapp-icon {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .whatsapp-float {
+    width: 45px;
+    height: 45px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .whatsapp-icon {
+    width: 25px;
+    height: 25px;
+  }
+}

@@ -1,0 +1,646 @@
+html,body{
+  padding: 0px !important;
+  margin: 0px !important;
+  height: 100%;
+  overflow-x: hidden; 
+  overscroll-behavior: none;
+  font-family: "Bebas Neue";
+}
+
+/* Encabezado de la página */
+
+@media screen and (max-width:992px){
+  .navbar-nav .nav-item{
+  text-align: center;
+  }
+
+  .contenedor-menu{
+    text-align: center;
+  }
+
+  .contenedor-menu button{
+    margin-right: 0rem;
+  }
+  .contenedor-menu button:last-child{
+    margin-left: 1rem;
+  }
+
+  .contenedor-menu{
+    margin-bottom: 1rem;
+  }
+}
+
+
+header{
+  z-index: 1;
+  position: sticky;
+  top: 0;
+  width: 100%;
+}
+.menu-principal{
+  padding: 0px !important;
+}
+.menu-container{
+  background-color: #000000 !important;
+  color: white !important;
+}
+
+.navbar-nav .nav-link{
+  font-size: 1.2rem;
+  color: white !important;
+}
+
+.navbar-nav .nav-link:hover{
+  color: #87ff00 !important;
+  text-decoration: underline;
+}
+
+.carrito{
+  border-radius: 2px !important;
+  border-color: transparent !important;
+  background-color: #87ff00 !important;
+  color: #000000 !important;
+  margin-right: 2rem;
+  font-size: 1.2rem !important;
+}
+.logo-img{
+  width: 4rem;
+  height: 4rem;
+}
+
+.menu-desplegable{
+  background-color: #87ff00 !important;
+}
+
+.contenedor-botones{
+  max-width: 10rem;
+  margin: 0rem;
+}
+
+
+
+/* Sección Presentación */
+
+.presentacion{
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (max-width:767px){
+  .presentacion .row{
+    margin-top: 0rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .presentacion .row .col-md-4 .card{
+  height: 12rem;
+  width: 95% !important;
+}
+
+}
+
+.presentacion .row .col-md-4 .card{
+  width: 25rem !important;
+}
+
+.presentacion .row .col-md-4 .card-body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.presentacion .row .col-md-4 .card .card-body h5{
+  color: #87ff00 !important;
+  font-size: 3rem !important;
+}
+
+.presentacion .row .col-md-4 .card h6{
+  font-size: 1.8rem;
+  color: #000000 !important;
+}
+
+.presentacion .row .col-md-4 .card p{
+  font-size: 1.2rem !important;
+  text-align: center;
+}
+
+
+/* Sección Nuevas Prendas */
+
+.productos-hombres h2 {
+    font-weight: bold;
+    font-size: 2rem;
+    color: #000;
+}
+
+/* Card */
+.producto-card {
+    background-color: #fff;
+    color: #000;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform .2s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Imagen */
+.producto-img {
+    width: 100%;
+    height: 260px;
+    object-fit: scale-down;
+    object-position: center;
+}
+
+/* Precio */
+.precio {
+    color: #60b300;
+    font-size: 1.4rem;
+}
+
+/* Dropdown talla */
+.btn-Talla {
+    background-color: transparent !important;
+    color: #000 !important;
+    border: 1px solid #d0d0d0;
+}
+
+.talla-menu {
+    background-color: #fff !important;
+}
+
+.dropdown-item:hover {
+    background-color: #31363f !important;
+    color: #fff !important;
+}
+
+/* Cantidad */
+.lblCantidad {
+    font-size: 0.9rem;
+}
+
+.inputCantidad {
+    width: 4rem;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Botón carrito */
+.btnCarrito {
+    background-color: #87ff00;
+    color: #4f9106;
+    width: 100%;
+    border: none;
+}
+
+.btnCarrito:hover {
+    background-color: #78e600;
+    color: #3e7a05;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .producto-img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 400px) {
+    .producto-img {
+        height: 220px;
+    }
+}
+
+/* Sección Más Vendidos */
+
+.masVendidos{
+  margin-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.masVendidos h2{
+  color: #000000;
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+.masVendidos .row{
+  margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.masVendidos .row .col-md-3{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.masVendidos .row .col-md-3 .card{
+  background-color:#ffffff !important;
+  color: #000000 !important;
+}
+
+.masVendidos .row .col-md-3 .card h5,.precio{
+  font-weight: bold;
+}
+
+.masVendidos .row .col-md-3 .card .precio{
+  color: #60b300;
+  font-weight: normal;
+  font-size: 1.5rem;
+}
+.masVendidos .row .col-md-3 .card .btn-Talla{
+  background-color: transparent !important; 
+  color: #000000 !important;
+}
+
+.masVendidos .row .col-md-3 .card .lblCantidad{
+  margin-left: 2rem;
+  margin-right: 0.3rem;
+}
+.masVendidos .row .col-md-3 .card #inputCantidad{
+  background-color: transparent ;
+  color: #000000;
+  border: 0.01rem #2a2a2aa0 solid;
+  border-radius: 0.3rem;
+  width: 4rem;
+  text-align: center;
+}
+
+.masVendidos .row .col-md-3 .card .talla-menu{
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+.masVendidos .row .col-md-3 .card .dropdown-item{
+  color:#000000 !important;
+}
+.masVendidos .row .col-md-3 .card .dropdown-item:hover{
+  background-color: #31363f !important;
+}
+
+.masVendidos .row .col-md-3 .card .btnCarrito{
+  margin-top: 1rem;
+  width: 100%;
+  background-color: #87ff00;
+  color: #4f9106;
+  border-color: transparent !important;
+}
+
+@media screen and (max-width:767px){
+  .masVendidos .row .col-md-3 {
+  margin-top: 1.2rem;
+}
+
+}
+/* Footer */
+
+@media screen and (max-width:767px){
+  .footer {
+    height: 40rem;
+  }
+
+  footer .col3{
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+footer .col1{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+footer .col1 p{
+  width: 100%;
+}
+
+footer .col2{
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+footer .col4{
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+footer .col1 .redes-sociales{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+}
+
+footer{
+  background: linear-gradient(to right, #7ED321, #4A5D23);
+  margin-top: auto;
+  padding: 5rem;
+  height: 15rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #000000;
+}
+
+footer .contenedor{
+  border-bottom: 0.1rem #000000 solid;
+  padding: 0.5rem;
+}
+
+footer .col1{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+}
+
+footer .col1 a{
+  font-size: 1rem;
+  text-decoration: none;
+  color: #000000;
+}
+
+footer .col1 a:last-child{
+  margin-left:2rem;
+}
+
+footer .col2 h3{
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+footer .col2 ul{
+  padding-left: 0px;
+}
+
+footer .col2 li{
+  color: #31363f;
+  list-style: none;
+  
+}
+
+footer .col3 h3{
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+footer .col3 .mapa{
+  height: 10rem;
+  width: 18rem;
+  border-radius: 1rem;
+}
+
+footer .col4 h2{
+  margin-top: 2rem;
+  font-size: 1.2rem;
+}
+
+footer .col4 a{
+  background-color: #171a1f;
+  border-color: transparent !important;
+  width: 100%;
+  margin-top: 1rem;
+  font-size: 1.5rem !important;
+}
+
+/* SECCION DE CARRITO */
+
+@media screen and (max-width:767px){
+  .carrito-card .card{
+    width: 100%;
+  }
+}
+
+.carrito-card{
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+.carrito-card ul{
+  padding-left: 0px;
+}
+
+.carrito-card ul li{
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.carrito-card h5{
+  font-weight: bold;
+  color: #60b300;
+}
+
+.carrito-card p{
+  color: #000000;
+}
+
+.carrito-card .card{
+  background-color: #ffffff;
+  border: 0.01rem solid #31363f;
+} 
+
+.carrito-card .card .row .col-sm-4{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carrito-card .card .row .col-sm-4 img{
+  width: 7rem;
+  height: 7rem;
+}
+
+.carrito-card .card .row .col-sm-8 h5,p {
+  font-size: 1rem !important;
+}
+
+.carrito-card .card .row .col-sm-8 h5{
+  color: #000000;
+}
+
+.carrito-card .card .row .col-sm-8 .card-text{
+  margin-bottom: 0.1rem;
+}
+
+.carrito-card .card .row .col-sm-8 .card-precio{
+  color: #4f9106 !important;
+  font-weight: bold;
+}
+
+.carrito-card .card .row .col-sm-8 input{
+  background-color: transparent ;
+  width: 3rem;
+}
+
+.carrito-card .card .row .col-sm-8 input{
+  color: #31363f !important;
+  text-align: center;
+}
+
+.carrito-card .card .row .col-sm-8 .cantidad-div{
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.carrito-card .card .row .col-sm-8 .btnMas,.btnMenos{
+  align-items: center !important;
+  background-color: transparent !important;
+  border-color: #ffffff !important;
+  color: #31363f !important;
+  font-size: 1.2rem !important; 
+  text-align: center !important;
+}
+
+.carrito-card .card .row .col-sm-8 .btnBorrar{
+  margin-left: 1rem;
+  color: #4f9106;
+  border: none;
+  background-color: transparent;
+}
+
+.carrito-card .card .row .col-sm-8 .btn{
+  --bs-btn-line-height: 0.8;
+  border-radius: 0px;
+  border-width: 0.01rem;
+}
+
+/* Ventana modal */
+
+.login-modal {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.login-modal h2 {
+  color: #000;
+  font-size: 1.6rem;
+}
+
+.input-custom {
+  border-radius: 12px;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+.input-custom:focus {
+  border-color: #90ee02;
+  box-shadow: 0 0 0 0.2rem rgba(144, 238, 2, 0.25);
+}
+
+.btn-login {
+  background-color: #90ee02;
+  color: #000;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  width: 8rem !important;
+}
+
+.btn-login:hover {
+  background-color: #76c702;
+  transform: scale(1.03);
+}
+
+.btn-outline-dark {
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.modal-footer p {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+
+/* Boton Whatsapp */
+
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 28px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  background-color: #20b958;
+  transform: scale(1.1);
+}
+
+.whatsapp-icon {
+  width: 35px;
+  height: 35px;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .whatsapp-icon {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .whatsapp-float {
+    width: 45px;
+    height: 45px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .whatsapp-icon {
+    width: 25px;
+    height: 25px;
+  }
+}
