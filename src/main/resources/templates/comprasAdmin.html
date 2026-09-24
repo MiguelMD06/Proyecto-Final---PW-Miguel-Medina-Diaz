@@ -51,8 +51,8 @@
             </li>
           </ul>
           <a th:href="@{/login}" class="btn btn-primary carrito" sec:authorize="!isAuthenticated()" title="Iniciar Sesión"><i class="bi bi-person-circle"></i></a>
-          <a th:href="@{/usuario/carrito}" class="btn btn-primary carrito" title="Carrito"><i class="bi bi-cart-fill"></i></a>
-          <a th:href="@{/usuario/compras}" class="btn btn-primary carrito" title="Pedidos"><i class="bi bi-bag-fill"></i></a>
+          <a sec:authorize="isAuthenticated()" th:href="@{/usuario/carrito}" class="btn btn-primary carrito" title="Carrito"><i class="bi bi-cart-fill"></i></a>
+          <a sec:authorize="isAuthenticated()" th:href="@{/usuario/compras}" class="btn btn-primary carrito" title="Pedidos"><i class="bi bi-bag-fill"></i></a>
           
   		<form th:action="@{/logout}" method="post" class="d-inline" sec:authorize="isAuthenticated()">
     				<button type="submit" class="btn btn-primary carrito" title="Cerrar Sesión"><i class="bi bi-box-arrow-left"></i></button>
