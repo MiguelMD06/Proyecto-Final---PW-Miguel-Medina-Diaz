@@ -1,0 +1,9 @@
+co.edu.local.xfit
+co.edu.local.xfit.config
+co.edu.local.xfit.controller
+co.edu.local.xfit.dto
+co.edu.local.xfit.model
+co.edu.local.xfit.repository
+co.edu.local.xfit.restcontroller
+co.edu.local.xfit.services
+co.edu.local.xfit.servicesimpl
