@@ -1,33 +1,83 @@
-HELP.md
+# ==============================================================================
+# Git Ignore - X-Fit E-commerce Deportivo (Spring Boot / Maven / Java 21)
+# ==============================================================================
+
+# Compiled & Build Artifacts
 target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven Wrapper
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
 
-### STS ###
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+
+# Logs & Runtime Dumps
+*.log
+logs/
+*.tmp
+*.bak
+*.swp
+*~
+hs_err_pid*
+replay_pid*
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE - Spring Tool Suite / Eclipse
 .apt_generated
 .classpath
 .factorypath
 .project
-.settings
+.settings/
 .springBeans
-.sts4-cache
+.sts4-cache/
 
-### IntelliJ IDEA ###
-.idea
+# IDE - IntelliJ IDEA
+.idea/
 *.iws
 *.iml
 *.ipr
+out/
 
-### NetBeans ###
+# IDE - Visual Studio Code
+.vscode/
+
+# IDE - NetBeans
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
-.vscode/
+# Documentation (Generated JavaDoc)
+HELP.md
+# Uncomment if javadoc folder should not be versioned:
+# doc/
+
+# Runtime Uploads (Preserve directory structure via .gitkeep)
+# uploads/images/*
+# !uploads/images/.gitkeep
